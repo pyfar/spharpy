@@ -20,9 +20,16 @@ def test_modal_strength_rigid():
     n_max = 5
     n_bins = 128
     k = np.linspace(0.5, 15, n_bins)
-    # ref data has wrong sign (calculated as i^(n-1) instead of i^(n+1)
 
     fname = './tests/data/modal_strength_rigid.mat'
-    reference = -loadmat(fname)['matrix']
+    reference = loadmat(fname)['matrix']
     bn = sh.modal_strength(n_max, k, arraytype='rigid')
     np.testing.assert_allclose(bn, reference)
+
+
+def test_modal_strength_rigid_low_kr_sign():
+    kr = np.array([1e-3])
+    bn_open = sh.modal_strength(0, kr, arraytype='open')
+    bn_rigid = sh.modal_strength(0, kr, arraytype='rigid')
+    np.testing.assert_allclose(bn_open, 4 * np.pi, rtol=1e-5)
+    np.testing.assert_allclose(bn_rigid, 4 * np.pi, rtol=1e-5)
