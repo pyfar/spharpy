@@ -852,7 +852,7 @@ def _modal_strength(n, kr, config):
     if config == 'open':
         ms = 4*np.pi*pow(1.0j, n) * _special.spherical_bessel(n, kr)
     elif config == 'rigid':
-        ms = 4*np.pi*pow(1.0j, n+1) / \
+        ms = 4*np.pi*pow(1.0j, n-1) / \
             _special.spherical_hankel(n, kr, derivative=True) / (kr)**2
     elif config == 'cardioid':
         ms = 4*np.pi*pow(1.0j, n) * \
