@@ -14,7 +14,7 @@ Python package for spherical array processing.
 Getting Started
 ===============
 
-Check out the [example notebooks](https://github.com/pyfar/pyfar/blob/main/examples) - also available on [mybinder.org](https://mybinder.org/v2/gh/pyfar/spharpy/main?filepath=examples/) - for a tour of basic functionality and
+Check out the [example notebooks](https://github.com/pyfar/pyfar/tree/main/examples/spharpy) - also available on [mybinder.org](https://mybinder.org/v2/gh/pyfar/spharpy/main?filepath=examples/) - for a tour of basic functionality and
 [read the docs](https://spharpy.readthedocs.io/en/stable) for the complete documentation.
 
 Installation
